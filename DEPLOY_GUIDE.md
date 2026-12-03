@@ -27,8 +27,8 @@ Este guia explica passo a passo como colocar sua própria instância do **Tentac
 2. Clone o repositório original (ou copie o código localmente) e aponte o `origin` para o seu novo repositório:
 
 ```bash
-git clone https://github.com/fpcoutinho/tentacle.git
-cd tentacle
+git clone https://github.com/abstractio-edu/abstractio-api.git
+cd abstractio-api
 git remote set-url origin https://github.com/<seu-usuario>/tentacle.git
 git push -u origin main
 ```

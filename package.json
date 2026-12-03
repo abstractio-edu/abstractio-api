@@ -27,16 +27,16 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/fpcoutinho/tentacle.git"
+    "url": "git+https://github.com/abstractio-edu/abstractio-api.git"
   },
   "keywords": [],
-  "author": "Filipe Coutinho <fpcoutinho5@gmail.com>",
+  "author": "Abstractio",
   "license": "ISC",
   "type": "module",
   "bugs": {
-    "url": "https://github.com/fpcoutinho/tentacle/issues"
+    "url": "https://github.com/abstractio-edu/abstractio-api/issues"
   },
-  "homepage": "https://github.com/fpcoutinho/tentacle#readme",
+  "homepage": "https://github.com/abstractio-edu/abstractio-api#readme",
   "dependencies": {
     "cors": "^2.8.6",
     "dotenv": "^17.4.2",
