@@ -1,0 +1,10 @@
+node_modules
+dist
+.env
+.vercel
+npm-debug.log*
+
+/plan
+/docs/temp
+
+firebase-service-account.json
